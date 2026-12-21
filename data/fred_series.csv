@@ -91,8 +91,9 @@ PCU322211322211,PPI: corrugated and solid fiber box manufacturing (index),2026-0
 PCU322211322211,PPI: corrugated and solid fiber box manufacturing (index),2026-06-01,481.444
 PCU322211322211,PPI: corrugated and solid fiber box manufacturing (index),2026-07-01,491.187
 PCU322211322211,PPI: corrugated and solid fiber box manufacturing (index),2026-08-01,501.629
-PCU322211322211,PPI: corrugated and solid fiber box manufacturing (index),2026-09-01,506.267
-PCU322211322211,PPI: corrugated and solid fiber box manufacturing (index),2026-10-01,506.674
+PCU322211322211,PPI: corrugated and solid fiber box manufacturing (index),2026-09-01,506.706
+PCU322211322211,PPI: corrugated and solid fiber box manufacturing (index),2026-10-01,508.435
+PCU322211322211,PPI: corrugated and solid fiber box manufacturing (index),2026-11-01,536.277
 GASDESW,"US diesel, weekly retail ($/gal)",2019-01-07,3.013
 GASDESW,"US diesel, weekly retail ($/gal)",2019-01-14,2.976
 GASDESW,"US diesel, weekly retail ($/gal)",2019-01-21,2.965
@@ -507,6 +508,7 @@ GASDESW,"US diesel, weekly retail ($/gal)",2026-11-16,5.937
 GASDESW,"US diesel, weekly retail ($/gal)",2026-11-23,5.695
 GASDESW,"US diesel, weekly retail ($/gal)",2026-11-30,5.474
 GASDESW,"US diesel, weekly retail ($/gal)",2026-12-07,5.286
+GASDESW,"US diesel, weekly retail ($/gal)",2026-12-14,5.015
 IPG322S,Industrial production: paper (index),2019-01-01,109.888
 IPG322S,Industrial production: paper (index),2019-02-01,109.3972
 IPG322S,Industrial production: paper (index),2019-03-01,108.0395
@@ -596,11 +598,12 @@ IPG322S,Industrial production: paper (index),2026-02-01,97.3567
 IPG322S,Industrial production: paper (index),2026-03-01,97.8433
 IPG322S,Industrial production: paper (index),2026-04-01,97.8509
 IPG322S,Industrial production: paper (index),2026-05-01,98.0093
-IPG322S,Industrial production: paper (index),2026-06-01,98.0695
-IPG322S,Industrial production: paper (index),2026-07-01,97.4534
-IPG322S,Industrial production: paper (index),2026-08-01,97.4354
-IPG322S,Industrial production: paper (index),2026-09-01,95.261
-IPG322S,Industrial production: paper (index),2026-10-01,95.1081
+IPG322S,Industrial production: paper (index),2026-06-01,98.0686
+IPG322S,Industrial production: paper (index),2026-07-01,97.4517
+IPG322S,Industrial production: paper (index),2026-08-01,97.4325
+IPG322S,Industrial production: paper (index),2026-09-01,95.2841
+IPG322S,Industrial production: paper (index),2026-10-01,95.3722
+IPG322S,Industrial production: paper (index),2026-11-01,95.5451
 ECOMSA,"E-commerce retail sales ($M, quarterly)",2019-01-01,128715
 ECOMSA,"E-commerce retail sales ($M, quarterly)",2019-04-01,133871
 ECOMSA,"E-commerce retail sales ($M, quarterly)",2019-07-01,142067
@@ -713,8 +716,8 @@ RSXFS,"Retail sales ex food services ($M, monthly)",2025-06-01,605482.0
 RSXFS,"Retail sales ex food services ($M, monthly)",2025-07-01,612075.0
 RSXFS,"Retail sales ex food services ($M, monthly)",2025-08-01,613570.0
 RSXFS,"Retail sales ex food services ($M, monthly)",2025-09-01,613777
-RSXFS,"Retail sales ex food services ($M, monthly)",2025-10-01,613622
-RSXFS,"Retail sales ex food services ($M, monthly)",2025-11-01,618029.0
+RSXFS,"Retail sales ex food services ($M, monthly)",2025-10-01,613603
+RSXFS,"Retail sales ex food services ($M, monthly)",2025-11-01,617464
 RSXFS,"Retail sales ex food services ($M, monthly)",2025-12-01,619122.0
 RSXFS,"Retail sales ex food services ($M, monthly)",2026-01-01,614871.0
 RSXFS,"Retail sales ex food services ($M, monthly)",2026-02-01,620373.0
@@ -724,5 +727,6 @@ RSXFS,"Retail sales ex food services ($M, monthly)",2026-05-01,641883.0
 RSXFS,"Retail sales ex food services ($M, monthly)",2026-06-01,642793.0
 RSXFS,"Retail sales ex food services ($M, monthly)",2026-07-01,639263.0
 RSXFS,"Retail sales ex food services ($M, monthly)",2026-08-01,648652
-RSXFS,"Retail sales ex food services ($M, monthly)",2026-09-01,653943
-RSXFS,"Retail sales ex food services ($M, monthly)",2026-10-01,655299
+RSXFS,"Retail sales ex food services ($M, monthly)",2026-09-01,653746
+RSXFS,"Retail sales ex food services ($M, monthly)",2026-10-01,655392
+RSXFS,"Retail sales ex food services ($M, monthly)",2026-11-01,654679
