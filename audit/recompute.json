@@ -124,21 +124,21 @@
   {
    "key": "prod24",
    "check": "US containerboard production, 2024",
-   "model": 38735703,
+   "model": 38686377,
    "anchor": 37700000.0,
-   "deviation": 0.0275,
+   "deviation": 0.0262,
    "tolerance": 0.05,
    "ok": true,
    "source": "AF&PA: 2025 production of 36.1 Mt was -4.4% y/y (derived)",
    "url": "https://www.afandpa.org/news/2026/afpa-releases-66th-annual-paper-industry-capacity-and-fiber-consumption-survey",
-   "note": "US mills' shipments plus exports in the solved 2024 network; the overshoot (+1.04 Mt) matches the Canadian import gap in the last row (1.04 Mt): board the solver makes at US mills that in reality crosses the border"
+   "note": "US mills' shipments plus exports in the solved 2024 network; the overshoot (+0.99 Mt) matches the Canadian import gap in the last row (0.99 Mt): board the solver makes at US mills that in reality crosses the border"
   },
   {
    "key": "prod25",
    "check": "US containerboard production, 2025 (model: October 2026 footprint)",
-   "model": 35376175,
+   "model": 35321072,
    "anchor": 36100000.0,
-   "deviation": -0.0201,
+   "deviation": -0.0216,
    "tolerance": 0.05,
    "ok": true,
    "source": "AF&PA 66th survey",
@@ -172,9 +172,9 @@
   {
    "key": "ip_int",
    "check": "IP board to its own box plants (share)",
-   "model": 0.8435041267226788,
+   "model": 0.8456636727127488,
    "anchor": 0.8,
-   "deviation": 0.0544,
+   "deviation": 0.0571,
    "tolerance": 0.12,
    "ok": true,
    "source": "IP 10-K FY2019-22: about 80%",
@@ -184,9 +184,9 @@
   {
    "key": "imports",
    "check": "Containerboard imports into the US, 2024 (model: Canadian mills' tons into US markets)",
-   "model": 364299,
+   "model": 413624,
    "anchor": 1400000.0,
-   "deviation": -0.7398,
+   "deviation": -0.7046,
    "tolerance": 0.0,
    "ok": null,
    "source": "Fastmarkets: 1.27 M tonnes, mostly from Canada",
@@ -196,9 +196,9 @@
   {
    "key": "haul_faf5",
    "check": "Average haul, October 2026 network vs FAF5 paper",
-   "model": 509.336,
+   "model": 492.343,
    "anchor": 581.0,
-   "deviation": -0.1233,
+   "deviation": -0.1526,
    "tolerance": 0.25,
    "ok": true,
    "strict": false,
@@ -208,16 +208,17 @@
   },
   {
    "key": "rail_faf5",
-   "check": "Rail share of domestic tons vs FAF5 paper",
-   "model": 0.426,
-   "anchor": 0.0812,
-   "deviation": 4.2463,
+   "check": "Rail share of domestic tons vs FAF5 paper (rail 8.1% to rail + multiple modes 24.0%)",
+   "model": 0.083,
+   "anchor": 0.2401,
+   "anchor_low": 0.0812,
+   "deviation": 0.0,
    "tolerance": 0.3,
-   "ok": false,
+   "ok": true,
    "strict": false,
    "source": "FAF5 2023, SCTG 27 (all paper and paperboard; containerboard is inside it): ton-miles / tons, domestic flows",
    "url": "https://faf.ornl.gov/faf5",
-   "note": "the model's rail flag is the cheaper-mode rule in freight_cost; FAF5 reports the mode actually used"
+   "note": "the model's rail flag is the cheaper-mode rule with a rail access premium of $37.50/t that export_json.py calibrates to the band's lower edge (FAF5's explicit rail share); this row shows the calibration closed, not an independent prediction"
   }
  ],
  "mills": {
@@ -434,53 +435,53 @@
   "exports_2024": 4600000.0,
   "demand_2026": 32200000.0,
   "exports_2026": 3600000.0,
-  "us_out_2024": 38735703,
-  "us_out_2026": 35376175,
-  "ca_2024": 364299,
-  "ca_2026": 423826,
-  "haul_2026": 509.336,
-  "rail_2026": 0.426,
-  "ip_int": 0.8435041267226788,
+  "us_out_2024": 38686377,
+  "us_out_2026": 35321072,
+  "ca_2024": 413624,
+  "ca_2026": 478927,
+  "haul_2026": 492.343,
+  "rail_2026": 0.083,
+  "ip_int": 0.8456636727127488,
   "kpi_2026": {
-   "objective_usd": 2200383857.638,
-   "freight_usd": 2091345091.609,
-   "premium_usd": 109038766.029,
+   "objective_usd": 2499030652.931,
+   "freight_usd": 2341905379.893,
+   "premium_usd": 157125273.038,
    "unmet_usd": 0.0,
    "tons_shipped_domestic": 32200000.0,
    "tons_exported": 3600000.0,
    "unmet_tons": 0.0,
-   "owner_purchased_from_market_tons": 726925.107,
-   "avg_haul_miles": 509.336,
-   "rail_share": 0.426,
-   "avg_freight_per_ton": 59.793,
+   "owner_purchased_from_market_tons": 1047501.82,
+   "avg_haul_miles": 492.343,
+   "rail_share": 0.083,
+   "avg_freight_per_ton": 67.131,
    "n_vars": 95211,
    "n_rows": 7141,
    "solve_seconds": 1.2
   },
   "kpi_2024": {
-   "objective_usd": 2383865919.626,
-   "freight_usd": 2299346978.737,
-   "premium_usd": 84518940.889,
+   "objective_usd": 2726904269.203,
+   "freight_usd": 2596106457.741,
+   "premium_usd": 130797811.462,
    "unmet_usd": 0.0,
    "tons_shipped_domestic": 34500000.0,
    "tons_exported": 4600000.0,
    "unmet_tons": 0.0,
-   "owner_purchased_from_market_tons": 563459.606,
-   "avg_haul_miles": 516.206,
-   "rail_share": 0.453,
-   "avg_freight_per_ton": 60.619,
+   "owner_purchased_from_market_tons": 871985.41,
+   "avg_haul_miles": 501.479,
+   "rail_share": 0.081,
+   "avg_freight_per_ton": 68.57,
    "n_vars": 100551,
    "n_rows": 7147,
    "solve_seconds": 1.1
   },
   "occ": {
    "occ_supply": 30512720.0,
-   "occ_to_mills": 17402650.961,
+   "occ_to_mills": 17686662.034,
    "occ_exported": 8400000.0,
-   "occ_unplaced": 4710069.039,
+   "occ_unplaced": 4426057.966,
    "appetite_scale": 1.0,
-   "avg_haul": 258.612,
-   "freight_usd": 952235842.858
+   "avg_haul": 261.602,
+   "freight_usd": 1052825114.446
   },
   "premium": 150.0,
   "freight": {
@@ -489,24 +490,56 @@
    "truck_per_mi": 0.125,
    "rail_fixed": 35.0,
    "rail_per_mi": 0.065,
-   "lane_source": "road_factor 1.2 x great-circle (assumption)",
-   "road_factor_median": 1.1972
+   "rail_access": 37.5,
+   "lane_source": "OSRM routed miles (ingest/osrm_lanes.py)",
+   "road_factor_median": 1.1972,
+   "rail_source": "rail access premium $37.50/t calibrated to FAF5 2023: rail 8.1% of domestic paper tons (met)",
+   "rail_breakeven_miles": 1075,
+   "rail_target": {
+    "target": 0.0812,
+    "basis": "rail",
+    "rail": 0.0812,
+    "multiple": 0.1589,
+    "band": [
+     0.0812,
+     0.2401
+    ],
+    "year": 2023,
+    "note": "FAF5 rail share of domestic paper tons, the measured number. FAF5 also reports a multiple-modes share (truck-rail and other combinations, undecomposed) that the model has no mode for; the band is reported, not assumed."
+   },
+   "rail_calibration": {
+    "rail_access": 37.5,
+    "rail_share": 0.08327806734363548,
+    "target": 0.0812,
+    "bounded": "met",
+    "iterations": 4,
+    "trace": [
+     [
+      0.0,
+      0.4261
+     ],
+     [
+      150.0,
+      0.0
+     ],
+     [
+      75.0,
+      0.0149
+     ],
+     [
+      37.5,
+      0.0833
+     ]
+    ]
+   }
   },
   "knockouts": [
-   {
-    "mill": "Monticello",
-    "st": "MS",
-    "owner": "Georgia-Pacific",
-    "cap_kt": 1000,
-    "musd": 101.4,
-    "unmet_kt": 0
-   },
    {
     "mill": "Cedar River",
     "st": "IA",
     "owner": "International Paper",
     "cap_kt": 1089,
-    "musd": 91.3,
+    "musd": 113.0,
     "unmet_kt": 0
    },
    {
@@ -514,7 +547,15 @@
     "st": "OR",
     "owner": "Georgia-Pacific",
     "cap_kt": 950,
-    "musd": 90.8,
+    "musd": 95.4,
+    "unmet_kt": 0
+   },
+   {
+    "mill": "Monticello",
+    "st": "MS",
+    "owner": "Georgia-Pacific",
+    "cap_kt": 1000,
+    "musd": 85.6,
     "unmet_kt": 0
    },
    {
@@ -522,31 +563,7 @@
     "st": "LA",
     "owner": "International Paper",
     "cap_kt": 1494,
-    "musd": 81.9,
-    "unmet_kt": 0
-   },
-   {
-    "mill": "DeRidder",
-    "st": "LA",
-    "owner": "Packaging Corp of America",
-    "cap_kt": 1065,
-    "musd": 63.6,
-    "unmet_kt": 0
-   },
-   {
-    "mill": "Counce",
-    "st": "TN",
-    "owner": "Packaging Corp of America",
-    "cap_kt": 1078,
-    "musd": 61.6,
-    "unmet_kt": 0
-   },
-   {
-    "mill": "Valliant",
-    "st": "OK",
-    "owner": "International Paper",
-    "cap_kt": 1420,
-    "musd": 60.9,
+    "musd": 76.9,
     "unmet_kt": 0
    },
    {
@@ -554,7 +571,31 @@
     "st": "LA",
     "owner": "Smurfit Westrock",
     "cap_kt": 790,
-    "musd": 55.1,
+    "musd": 67.8,
+    "unmet_kt": 0
+   },
+   {
+    "mill": "DeRidder",
+    "st": "LA",
+    "owner": "Packaging Corp of America",
+    "cap_kt": 1065,
+    "musd": 66.4,
+    "unmet_kt": 0
+   },
+   {
+    "mill": "Counce",
+    "st": "TN",
+    "owner": "Packaging Corp of America",
+    "cap_kt": 1078,
+    "musd": 64.3,
+    "unmet_kt": 0
+   },
+   {
+    "mill": "Valliant",
+    "st": "OK",
+    "owner": "International Paper",
+    "cap_kt": 1420,
+    "musd": 58.7,
     "unmet_kt": 0
    },
    {
@@ -562,15 +603,15 @@
     "st": "AL",
     "owner": "Smurfit Westrock",
     "cap_kt": 864,
-    "musd": 44.3,
+    "musd": 45.4,
     "unmet_kt": 0
    },
    {
-    "mill": "Pine Hill",
-    "st": "AL",
+    "mill": "Rome",
+    "st": "GA",
     "owner": "International Paper",
-    "cap_kt": 900,
-    "musd": 43.6,
+    "cap_kt": 850,
+    "musd": 42.2,
     "unmet_kt": 0
    }
   ]
