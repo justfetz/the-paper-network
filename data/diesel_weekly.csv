@@ -1,4 +1,5 @@
 date,region,usd_per_gal
+2026-12-21,US,4.786
 2026-12-14,US,5.015
 2026-12-07,US,5.286
 2026-11-30,US,5.474
@@ -1708,6 +1709,7 @@ date,region,usd_per_gal
 1994-04-04,US,1.109
 1994-03-28,US,1.107
 1994-03-21,US,1.106
+2026-12-21,East Coast,4.955
 2026-12-14,East Coast,5.155
 2026-12-07,East Coast,5.327
 2026-11-30,East Coast,5.449
@@ -3417,6 +3419,7 @@ date,region,usd_per_gal
 1994-04-04,East Coast,1.122
 1994-03-28,East Coast,1.115
 1994-03-21,East Coast,1.119
+2026-12-21,Midwest,4.603
 2026-12-14,Midwest,4.828
 2026-12-07,Midwest,5.161
 2026-11-30,Midwest,5.388
@@ -5126,6 +5129,7 @@ date,region,usd_per_gal
 1994-04-04,Midwest,1.087
 1994-03-28,Midwest,1.089
 1994-03-21,Midwest,1.087
+2026-12-21,Gulf Coast,4.438
 2026-12-14,Gulf Coast,4.713
 2026-12-07,Gulf Coast,4.943
 2026-11-30,Gulf Coast,5.104
@@ -6835,6 +6839,7 @@ date,region,usd_per_gal
 1994-04-04,Gulf Coast,1.069
 1994-03-28,Gulf Coast,1.064
 1994-03-21,Gulf Coast,1.065
+2026-12-21,Rocky Mountain,4.695
 2026-12-14,Rocky Mountain,4.892
 2026-12-07,Rocky Mountain,5.247
 2026-11-30,Rocky Mountain,5.528
@@ -8544,6 +8549,7 @@ date,region,usd_per_gal
 1994-04-04,Rocky Mountain,1.103
 1994-03-28,Rocky Mountain,1.1
 1994-03-21,Rocky Mountain,1.105
+2026-12-21,West Coast,5.68
 2026-12-14,West Coast,5.894
 2026-12-07,West Coast,6.258
 2026-11-30,West Coast,6.501

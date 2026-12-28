@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-28",
  "anchors": {
   "cap24": {
    "value": 41400000.0,
@@ -124,9 +124,9 @@
   {
    "key": "prod24",
    "check": "US containerboard production, 2024",
-   "model": 38739246,
+   "model": 38735703,
    "anchor": 37700000.0,
-   "deviation": 0.0276,
+   "deviation": 0.0275,
    "tolerance": 0.05,
    "ok": true,
    "source": "AF&PA: 2025 production of 36.1 Mt was -4.4% y/y (derived)",
@@ -136,9 +136,9 @@
   {
    "key": "prod25",
    "check": "US containerboard production, 2025 (model: October 2026 footprint)",
-   "model": 35369140,
+   "model": 35376175,
    "anchor": 36100000.0,
-   "deviation": -0.0202,
+   "deviation": -0.0201,
    "tolerance": 0.05,
    "ok": true,
    "source": "AF&PA 66th survey",
@@ -172,9 +172,9 @@
   {
    "key": "ip_int",
    "check": "IP board to its own box plants (share)",
-   "model": 0.8439403610969026,
+   "model": 0.8435041267226788,
    "anchor": 0.8,
-   "deviation": 0.0549,
+   "deviation": 0.0544,
    "tolerance": 0.12,
    "ok": true,
    "source": "IP 10-K FY2019-22: about 80%",
@@ -184,9 +184,9 @@
   {
    "key": "imports",
    "check": "Containerboard imports into the US, 2024 (model: Canadian mills' tons into US markets)",
-   "model": 360756,
+   "model": 364299,
    "anchor": 1400000.0,
-   "deviation": -0.7423,
+   "deviation": -0.7398,
    "tolerance": 0.0,
    "ok": null,
    "source": "Fastmarkets: 1.27 M tonnes, mostly from Canada",
@@ -196,9 +196,9 @@
   {
    "key": "haul_faf5",
    "check": "Average haul, October 2026 network vs FAF5 paper",
-   "model": 509.958,
+   "model": 509.336,
    "anchor": 581.0,
-   "deviation": -0.1223,
+   "deviation": -0.1233,
    "tolerance": 0.25,
    "ok": true,
    "strict": false,
@@ -434,53 +434,53 @@
   "exports_2024": 4600000.0,
   "demand_2026": 32200000.0,
   "exports_2026": 3600000.0,
-  "us_out_2024": 38739246,
-  "us_out_2026": 35369140,
-  "ca_2024": 360756,
-  "ca_2026": 430861,
-  "haul_2026": 509.958,
+  "us_out_2024": 38735703,
+  "us_out_2026": 35376175,
+  "ca_2024": 364299,
+  "ca_2026": 423826,
+  "haul_2026": 509.336,
   "rail_2026": 0.426,
-  "ip_int": 0.8439403610969026,
+  "ip_int": 0.8435041267226788,
   "kpi_2026": {
-   "objective_usd": 2201518969.624,
-   "freight_usd": 2092912752.331,
-   "premium_usd": 108606217.292,
+   "objective_usd": 2200383857.638,
+   "freight_usd": 2091345091.609,
+   "premium_usd": 109038766.029,
    "unmet_usd": 0.0,
    "tons_shipped_domestic": 32200000.0,
    "tons_exported": 3600000.0,
    "unmet_tons": 0.0,
-   "owner_purchased_from_market_tons": 724041.449,
-   "avg_haul_miles": 509.958,
+   "owner_purchased_from_market_tons": 726925.107,
+   "avg_haul_miles": 509.336,
    "rail_share": 0.426,
-   "avg_freight_per_ton": 59.843,
+   "avg_freight_per_ton": 59.793,
    "n_vars": 95211,
    "n_rows": 7141,
-   "solve_seconds": 1.3
+   "solve_seconds": 1.2
   },
   "kpi_2024": {
-   "objective_usd": 2384441370.18,
-   "freight_usd": 2299938342.675,
-   "premium_usd": 84503027.505,
+   "objective_usd": 2383865919.626,
+   "freight_usd": 2299346978.737,
+   "premium_usd": 84518940.889,
    "unmet_usd": 0.0,
    "tons_shipped_domestic": 34500000.0,
    "tons_exported": 4600000.0,
    "unmet_tons": 0.0,
-   "owner_purchased_from_market_tons": 563353.517,
-   "avg_haul_miles": 516.461,
-   "rail_share": 0.454,
-   "avg_freight_per_ton": 60.636,
+   "owner_purchased_from_market_tons": 563459.606,
+   "avg_haul_miles": 516.206,
+   "rail_share": 0.453,
+   "avg_freight_per_ton": 60.619,
    "n_vars": 100551,
    "n_rows": 7147,
-   "solve_seconds": 1.2
+   "solve_seconds": 1.1
   },
   "occ": {
    "occ_supply": 30512720.0,
-   "occ_to_mills": 17426164.755,
+   "occ_to_mills": 17402650.961,
    "occ_exported": 8400000.0,
-   "occ_unplaced": 4686555.245,
+   "occ_unplaced": 4710069.039,
    "appetite_scale": 1.0,
-   "avg_haul": 258.669,
-   "freight_usd": 953326610.783
+   "avg_haul": 258.612,
+   "freight_usd": 952235842.858
   },
   "premium": 150.0,
   "freight": {
@@ -490,7 +490,7 @@
    "rail_fixed": 35.0,
    "rail_per_mi": 0.065,
    "lane_source": "road_factor 1.2 x great-circle (assumption)",
-   "road_factor_median": 1.1975
+   "road_factor_median": 1.1972
   },
   "knockouts": [
    {
@@ -506,7 +506,7 @@
     "st": "IA",
     "owner": "International Paper",
     "cap_kt": 1089,
-    "musd": 91.0,
+    "musd": 91.3,
     "unmet_kt": 0
    },
    {
@@ -514,7 +514,7 @@
     "st": "OR",
     "owner": "Georgia-Pacific",
     "cap_kt": 950,
-    "musd": 90.7,
+    "musd": 90.8,
     "unmet_kt": 0
    },
    {
@@ -522,7 +522,7 @@
     "st": "LA",
     "owner": "International Paper",
     "cap_kt": 1494,
-    "musd": 81.7,
+    "musd": 81.9,
     "unmet_kt": 0
    },
    {
@@ -530,7 +530,7 @@
     "st": "LA",
     "owner": "Packaging Corp of America",
     "cap_kt": 1065,
-    "musd": 63.1,
+    "musd": 63.6,
     "unmet_kt": 0
    },
    {
@@ -538,7 +538,7 @@
     "st": "TN",
     "owner": "Packaging Corp of America",
     "cap_kt": 1078,
-    "musd": 61.4,
+    "musd": 61.6,
     "unmet_kt": 0
    },
    {
@@ -546,7 +546,7 @@
     "st": "OK",
     "owner": "International Paper",
     "cap_kt": 1420,
-    "musd": 60.6,
+    "musd": 60.9,
     "unmet_kt": 0
    },
    {
@@ -554,7 +554,7 @@
     "st": "LA",
     "owner": "Smurfit Westrock",
     "cap_kt": 790,
-    "musd": 54.6,
+    "musd": 55.1,
     "unmet_kt": 0
    },
    {
@@ -570,7 +570,7 @@
     "st": "AL",
     "owner": "International Paper",
     "cap_kt": 900,
-    "musd": 43.4,
+    "musd": 43.6,
     "unmet_kt": 0
    }
   ]

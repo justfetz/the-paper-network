@@ -1,6 +1,6 @@
 # Receipts: how The Paper Network's numbers are checked
 
-Generated 2026-12-21 by `audit/recompute.py` from `data/mills_final.csv` and `data/paper_network.json`. It needs no network access; run it yourself and you get these tables.
+Generated 2026-12-28 by `audit/recompute.py` from `data/mills_final.csv` and `data/paper_network.json`. It needs no network access; run it yourself and you get these tables.
 
 Every figure in the model is public, and every mill row carries its source. This page sets the model's totals against the public anchors, shows what each mill figure rests on, lists what the last audit changed and why, and shows how far the outputs move when the assumptions move. If a number here is wrong, the fix is one row and one source: see the end of the page.
 
@@ -8,7 +8,7 @@ Every figure in the model is public, and every mill row carries its source. This
 
 - **US capacity, 2024:** 40.76 Mt in the database against 41.40 Mt from AF&PA (-1.6%).
 - **Closures, February 2025 to March 2026:** the database retires 4.03 Mt; Fastmarkets counted about 3.90 Mt (+3.4%).
-- **Production:** the solved 2024 network makes 38.74 Mt at US mills against AF&PA's 37.70 Mt (+2.8%); the October 2026 network makes 35.37 Mt against 2025's 36.10 Mt (-2.0%).
+- **Production:** the solved 2024 network makes 38.74 Mt at US mills against AF&PA's 37.70 Mt (+2.8%); the October 2026 network makes 35.38 Mt against 2025's 36.10 Mt (-2.0%).
 - **Why 2024 production runs high:** the overshoot (+1.04 Mt) is the Canadian import gap (1.04 Mt). With demand and exports as assumed, every ton the solver does not buy from Canada it makes at a US mill; that is an explanation of the gap, not a second check.
 - **Company totals:** independent public per-mill figures for International Paper sum to within 4.4% of IP's own disclosed total, and PCA's to within 4.3% of PCA's. Smurfit Westrock's US and Canadian rows are read straight from its 10-K mill table.
 - **10 of 11 checked anchors are inside tolerance.** Two known gaps are shown, not hidden: the solver keeps more of IP's board in-house than IP reports, and it buys less Canadian board than actually crosses the border.
@@ -23,12 +23,12 @@ Every figure in the model is public, and every mill row carries its source. This
 | US capacity after those closures | 37.15 Mt | 37.50 Mt | -0.9% | within tolerance | [41.4 Mt less 3.9 Mt (derived); the model's October 2026 footprint also carries IP's Riverdale PM16 conversion, due by Q3 2026](https://www.fastmarkets.com/insights/north-american-containerboard-market-capacity-cuts/) |
 | US capacity, 2025 (AF&PA annual figure) | 36.97 Mt | 39.30 Mt | -5.9% | within tolerance | [AF&PA 66th survey: -5.1% in 2025 (derived). AF&PA counts a mill that closed in September for most of the year, so its annual figure sits above a year-end footprint](https://www.afandpa.org/news/2026/afpa-releases-66th-annual-paper-industry-capacity-and-fiber-consumption-survey) |
 | US containerboard production, 2024 | 38.74 Mt | 37.70 Mt | +2.8% | within tolerance | [AF&PA: 2025 production of 36.1 Mt was -4.4% y/y (derived)](https://www.afandpa.org/news/2026/afpa-releases-66th-annual-paper-industry-capacity-and-fiber-consumption-survey) |
-| US containerboard production, 2025 (model: October 2026 footprint) | 35.37 Mt | 36.10 Mt | -2.0% | within tolerance | [AF&PA 66th survey](https://www.afandpa.org/news/2026/afpa-releases-66th-annual-paper-industry-capacity-and-fiber-consumption-survey) |
+| US containerboard production, 2025 (model: October 2026 footprint) | 35.38 Mt | 36.10 Mt | -2.0% | within tolerance | [AF&PA 66th survey](https://www.afandpa.org/news/2026/afpa-releases-66th-annual-paper-industry-capacity-and-fiber-consumption-survey) |
 | International Paper: public per-mill figures, summed, vs IP's own 2024 US total | 12.42 Mt | 12.98 Mt | -4.4% | within tolerance | [IP FY2024 annual report, Appendix II: 12,984 thousand short tons including Campti](https://www.sec.gov/Archives/edgar/data/51434/000119312525069955/d856503dars.pdf) |
 | PCA: last per-mill disclosures, summed, vs PCA's own year-end-2025 total | 5.55 Mt | 5.80 Mt | -4.3% | within tolerance | [PCA FY2025 10-K: about 5.8 million tons (358 BSF)](https://www.sec.gov/Archives/edgar/data/75677/000119312526074129/pkg-20251231.htm) |
-| IP board to its own box plants (share) | 0.844 | 0.800 | +5.5% | within tolerance | [IP 10-K FY2019-22: about 80%](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000051434&type=10-K) |
-| Containerboard imports into the US, 2024 (model: Canadian mills' tons into US markets) | 0.36 Mt | 1.40 Mt | -74.2% | known gap, shown | [Fastmarkets: 1.27 M tonnes, mostly from Canada](https://www.fastmarkets.com/insights/north-american-linerboard-price-increases/) |
-| Average haul, October 2026 network vs FAF5 paper | 509.958 | 581.000 | -12.2% | within tolerance | [FAF5 2023, SCTG 27 (all paper and paperboard; containerboard is inside it): ton-miles / tons, domestic flows](https://faf.ornl.gov/faf5) |
+| IP board to its own box plants (share) | 0.844 | 0.800 | +5.4% | within tolerance | [IP 10-K FY2019-22: about 80%](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000051434&type=10-K) |
+| Containerboard imports into the US, 2024 (model: Canadian mills' tons into US markets) | 0.36 Mt | 1.40 Mt | -74.0% | known gap, shown | [Fastmarkets: 1.27 M tonnes, mostly from Canada](https://www.fastmarkets.com/insights/north-american-linerboard-price-increases/) |
+| Average haul, October 2026 network vs FAF5 paper | 509.336 | 581.000 | -12.3% | within tolerance | [FAF5 2023, SCTG 27 (all paper and paperboard; containerboard is inside it): ton-miles / tons, domestic flows](https://faf.ornl.gov/faf5) |
 | Rail share of domestic tons vs FAF5 paper | 0.426 | 0.081 | +424.6% | outside tolerance | [FAF5 2023, SCTG 27 (all paper and paperboard; containerboard is inside it): ton-miles / tons, domestic flows](https://faf.ornl.gov/faf5) |
 
 What each model figure is:
